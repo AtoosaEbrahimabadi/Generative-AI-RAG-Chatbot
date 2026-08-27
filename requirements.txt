@@ -1,0 +1,7 @@
+# Evaluation only (eval_retrieval.py) -- no API key, no model download.
+numpy>=1.26
+scikit-learn>=1.4
+
+# Running the chatbot and the LLM-as-judge eval (eval_answers.py).
+langchain-google-genai>=2.0
+python-dotenv>=1.0
